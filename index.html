@@ -13,72 +13,13 @@
             box-sizing: border-box;
         }
 
-        :root {
-            --primary: #0a192f;
-            --secondary: #64ffda;
-            --accent: #ff6b9d;
-            --text: #e6f1ff;
-            --dark: #020c1b;
-        }
-
         body {
             font-family: 'Space Grotesk', sans-serif;
-            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
-            color: var(--text);
+            background: #0a192f;
+            color: #e6f1ff;
             line-height: 1.6;
             overflow-x: hidden;
             min-height: 100vh;
-            position: relative;
-        }
-
-        .tech-background {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-            overflow: hidden;
-            opacity: 0.1;
-        }
-
-        .binary-code {
-            position: absolute;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 14px;
-            color: var(--secondary);
-            white-space: nowrap;
-            animation: scroll 20s linear infinite;
-        }
-
-        @keyframes scroll {
-            0% {
-                transform: translateY(-100%);
-            }
-            100% {
-                transform: translateY(100vh);
-            }
-        }
-
-        .data-point {
-            position: absolute;
-            width: 6px;
-            height: 6px;
-            background: var(--accent);
-            border-radius: 50%;
-            opacity: 0.7;
-            animation: pulse 3s infinite;
-        }
-
-        @keyframes pulse {
-            0%, 100% {
-                transform: scale(1);
-                opacity: 0.7;
-            }
-            50% {
-                transform: scale(1.5);
-                opacity: 0.3;
-            }
         }
 
         .container {
@@ -90,19 +31,17 @@
         .header {
             text-align: center;
             margin-bottom: 50px;
-            position: relative;
         }
 
         h1 {
-            font-size: 3.5rem;
-            color: var(--secondary);
+            font-size: 2.5rem;
+            color: #64ffda;
             margin-bottom: 10px;
-            text-shadow: 0 0 10px rgba(100, 255, 218, 0.5);
         }
 
         .subtitle {
             font-size: 1.2rem;
-            color: var(--text);
+            color: #e6f1ff;
             opacity: 0.8;
             font-weight: 300;
             letter-spacing: 2px;
@@ -110,23 +49,21 @@
 
         .birthday-badge {
             display: inline-block;
-            background: linear-gradient(45deg, var(--secondary), var(--accent));
-            color: var(--primary);
+            background: #64ffda;
+            color: #0a192f;
             padding: 8px 20px;
             border-radius: 30px;
             font-weight: 500;
             margin-top: 15px;
             font-size: 0.9rem;
-            box-shadow: 0 4px 15px rgba(100, 255, 218, 0.3);
         }
 
         .message-card {
-            background: rgba(10, 25, 47, 0.7);
-            backdrop-filter: blur(12px);
+            background: rgba(10, 25, 47, 0.9);
             border-radius: 16px;
             padding: 40px;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-            border: 1px solid rgba(100, 255, 218, 0.1);
+            border: 1px solid rgba(100, 255, 218, 0.2);
             margin-bottom: 30px;
         }
 
@@ -136,20 +73,8 @@
 
         .message-section h2 {
             font-size: 1.8rem;
-            color: var(--secondary);
+            color: #64ffda;
             margin-bottom: 20px;
-            position: relative;
-            display: inline-block;
-        }
-
-        .message-section h2::after {
-            content: '';
-            position: absolute;
-            bottom: -8px;
-            left: 0;
-            width: 50px;
-            height: 2px;
-            background: var(--accent);
         }
 
         p {
@@ -159,18 +84,18 @@
         }
 
         .highlight {
-            color: var(--secondary);
+            color: #64ffda;
             font-weight: 500;
         }
 
         .accent {
-            color: var(--accent);
+            color: #ff6b9d;
             font-weight: 500;
         }
 
         .memory {
-            background: rgba(100, 255, 218, 0.05);
-            border-left: 3px solid var(--secondary);
+            background: rgba(100, 255, 218, 0.1);
+            border-left: 3px solid #64ffda;
             padding: 15px 20px;
             border-radius: 0 8px 8px 0;
             margin: 20px 0;
@@ -186,7 +111,7 @@
         }
 
         .callout h3 {
-            color: var(--accent);
+            color: #ff6b9d;
             margin-bottom: 15px;
             font-size: 1.4rem;
         }
@@ -195,7 +120,7 @@
             text-align: center;
             margin: 30px 0;
             padding: 20px;
-            background: rgba(100, 255, 218, 0.05);
+            background: rgba(100, 255, 218, 0.1);
             border-radius: 12px;
             border: 1px solid rgba(100, 255, 218, 0.2);
         }
@@ -203,7 +128,7 @@
         .palindrome h3 {
             font-family: 'JetBrains Mono', monospace;
             font-size: 2.5rem;
-            color: var(--secondary);
+            color: #64ffda;
             margin-bottom: 10px;
         }
 
@@ -211,13 +136,13 @@
             text-align: center;
             margin: 50px 0 30px;
             padding: 30px;
-            background: rgba(100, 255, 218, 0.05);
+            background: rgba(100, 255, 218, 0.1);
             border-radius: 15px;
             border: 1px solid rgba(100, 255, 218, 0.2);
         }
 
         .birthday-wish h3 {
-            color: var(--secondary);
+            color: #64ffda;
             font-size: 1.8rem;
             margin-bottom: 20px;
         }
@@ -231,7 +156,7 @@
             text-align: right;
             margin-top: 40px;
             font-size: 1.3rem;
-            color: var(--secondary);
+            color: #64ffda;
         }
 
         .footer {
@@ -256,7 +181,7 @@
             }
             
             h1 {
-                font-size: 2.5rem;
+                font-size: 2rem;
             }
             
             .message-section h2 {
@@ -266,10 +191,6 @@
     </style>
 </head>
 <body>
-    <div class="tech-background" id="techBg">
-        <!-- Binary code and data points will be generated by JavaScript -->
-    </div>
-
     <div class="container">
         <div class="header">
             <h1>Happy Birthday, Tot!</h1>
@@ -326,30 +247,7 @@
     </div>
 
     <script>
-        // Create binary code animation in background
-        const techBg = document.getElementById('techBg');
-        
-        // Add binary code elements
-        for (let i = 0; i < 50; i++) {
-            const binary = document.createElement('div');
-            binary.className = 'binary-code';
-            binary.textContent = Array(50).fill(0).map(() => Math.random() > 0.5 ? '1' : '0').join('');
-            binary.style.left = `${Math.random() * 100}%`;
-            binary.style.animationDelay = `${Math.random() * 20}s`;
-            techBg.appendChild(binary);
-        }
-        
-        // Add data points
-        for (let i = 0; i < 100; i++) {
-            const point = document.createElement('div');
-            point.className = 'data-point';
-            point.style.left = `${Math.random() * 100}%`;
-            point.style.top = `${Math.random() * 100}%`;
-            point.style.animationDelay = `${Math.random() * 3}s`;
-            techBg.appendChild(point);
-        }
-        
-        // Add typewriter effect to first paragraph
+        // Simple typewriter effect - deployment safe
         document.addEventListener('DOMContentLoaded', function() {
             const firstParagraph = document.querySelector('.message-section:first-of-type p:nth-child(2)');
             if (firstParagraph) {
@@ -365,7 +263,6 @@
                     }
                 };
                 
-                // Start the typewriter effect after a short delay
                 setTimeout(typeWriter, 1000);
             }
         });
